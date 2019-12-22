@@ -1,4 +1,5 @@
 ### Bootstrap Wiki
+- Wiki의 내용은 코드에서 간략한 부분만 설명해 놓은 것임으로 직접 코드와 결과를 보면서 실습하는 것이 좋습니다.
 - - - -
 ##### 1. Bootstrap이란?
 - 프론트엔드 개발을 더 쉽고 빠르게 할 수 있는 Web Design Framework
